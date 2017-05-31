@@ -1,4 +1,4 @@
-List of maps and places that can be pinpointed/indicated through search intent from external application (v1.0.0-beta):
+List of maps and places that can be pinpointed/indicated through search intent from external application (v1.0.1-beta):
 
 * pb_acs
   + aerobics_hall
@@ -211,7 +211,7 @@ List of maps and places that can be pinpointed/indicated through search intent f
   + 045b
   + 046b
   + 047b
-  + 048b
+  + gym_048b
   + 054b
   + 056b
   + 057b
